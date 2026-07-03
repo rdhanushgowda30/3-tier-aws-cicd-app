@@ -1,13 +1,77 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-  <title>3 Tier App</title>
+  <meta charset="UTF-8">
+  <title>Cricketers Stats Dashboard</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      margin-top: 20px;
+      color: #222;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 15px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    #output {
+      margin-top: 20px;
+    }
+
+    table {
+      margin: auto;
+      border-collapse: collapse;
+      width: 80%;
+      background: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background: #007bff;
+      color: white;
+    }
+
+    tr:hover {
+      background: #f1f1f1;
+    }
+  </style>
 </head>
+
 <body>
-  <h1>Frontend is working 🚀</h1>
-  <button onclick="loadData()">Load Data</button>
-  <pre id="output"></pre>
+
+  <h1>🏏 Cricketers Stats Dashboard</h1>
+
+  <button onclick="loadData()">Load Players</button>
+
+  <div id="output"></div>
 
   <script src="app.js"></script>
+
 </body>
+
 </html>

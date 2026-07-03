@@ -19,8 +19,8 @@ app.get("/", (req, res) => {
   res.send("Backend is running 🚀");
 });
 
-app.get("/data", (req, res) => {
-  db.query("SELECT NOW() as time", (err, result) => {
+app.get("/cricketers", (req, res) => {
+  db.query("SELECT * FROM cricketers", (err, result) => {
     if (err) return res.status(500).send(err);
     res.json(result);
   });
